@@ -1,6 +1,6 @@
 This is our current roadmap.
 
-Roadmap May, June (2 months)
+Roadmap June, July (2 months)
 
 Legend:
 - 🎯 = Target
