@@ -2,6 +2,10 @@ This is our current roadmap.
 
 Roadmap May, June (2 months)
 
+Legend:
+Target        - 🎯
+Design Done   - ☑️ 
+Done          - ✅
 
 ***
 
