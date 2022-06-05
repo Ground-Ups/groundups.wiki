@@ -12,10 +12,10 @@ Legend:
 
 |             | Week 1      | Week 2      | Week 3      | Week 4      | Week 5      | Week 6      | Week 7      | Week 8      |
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| [Grid](https://github.com/Ground-Ups/groundups/issues/20) | 🎯 |  |  |  |  |  |  |  |
-| [Icon](https://github.com/Ground-Ups/groundups/issues/21) | 🎯 |  |  |  |  |  |  |  |
-| [Button](https://github.com/Ground-Ups/groundups/issues/12) | 🎯 |  |  |  |  |  |  |  |
-| [Paragraphs](https://github.com/Ground-Ups/groundups/issues/25) | 🎯 |  |  |  |  |  |  |  |
+| [Grid](https://github.com/Ground-Ups/groundups/issues/20) | 🎯☑️✅ |  |  |  |  |  |  |  |
+| [Icon](https://github.com/Ground-Ups/groundups/issues/21) | 🎯☑️ |  |  |  |  |  |  |  |
+| [Button](https://github.com/Ground-Ups/groundups/issues/12) | 🎯☑️ |  |  |  |  |  |  |  |
+| [Paragraphs](https://github.com/Ground-Ups/groundups/issues/25) | 🎯☑️ |  |  |  |  |  |  |  |
 | [Alerts](https://github.com/Ground-Ups/groundups/issues/9) |  | 🎯 |  |  |  |  |  |  |
 | [Avatar](https://github.com/Ground-Ups/groundups/issues/10) |  | 🎯 |  |  |  |  |  |  |
 | [Badges](https://github.com/Ground-Ups/groundups/issues/11) |  | 🎯 |  |  |  |  |  |  |
