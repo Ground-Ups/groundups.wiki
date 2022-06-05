@@ -15,7 +15,7 @@ Legend:
 | [Grid](https://github.com/Ground-Ups/groundups/issues/20) | 🎯☑️✅ |  |  |  |  |  |  |  |
 | [Icon](https://github.com/Ground-Ups/groundups/issues/21) | 🎯☑️ |  |  |  |  |  |  |  |
 | [Button](https://github.com/Ground-Ups/groundups/issues/12) | 🎯☑️ |  |  |  |  |  |  |  |
-| [Paragraphs](https://github.com/Ground-Ups/groundups/issues/25) | 🎯☑️ |  |  |  |  |  |  |  |
+| [Paragraphs](https://github.com/Ground-Ups/groundups/issues/25) | 🎯☑️✅ |  |  |  |  |  |  |  |
 | [Alerts](https://github.com/Ground-Ups/groundups/issues/9) |  | 🎯 |  |  |  |  |  |  |
 | [Avatar](https://github.com/Ground-Ups/groundups/issues/10) |  | 🎯 |  |  |  |  |  |  |
 | [Badges](https://github.com/Ground-Ups/groundups/issues/11) |  | 🎯 |  |  |  |  |  |  |
